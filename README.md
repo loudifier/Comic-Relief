@@ -48,7 +48,7 @@ The proof files and QA tests are also available automatically via GitHub Actions
 
 ## Most Recent Change
 
-**V1.310 26 DEV 2026**
+**V1.310 27 DEC 2026**
 - Added 'Ǵ' and 'ǵ' for full Karakalpak language coverage
 
 ## License

@@ -29,5 +29,5 @@ V1.3 26 Oct 2025
 - Fixed jagged outlines on regular weight 'þ' and bold '₵'
 - Fixed poor diacritic alignment on combined variants of bold 'E'
 
-V1.3.1 26 DEV 2026
+V1.3.1 27 DEC 2026
 - Added 'Ǵ' and 'ǵ' for full Karakalpak language coverage
