@@ -810,7 +810,7 @@ Grid
  1904 1504.19 l 25
 EndSplineSet
 TeXData: 1 0 0 313344 156672 104448 525952 -1048576 104448 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-BeginChars: 1114218 701
+BeginChars: 1114218 703
 
 StartChar: glyph0
 Encoding: 1114112 -1 0
@@ -32755,6 +32755,30 @@ LayerCount: 2
 Fore
 Refer: 216 732 N 1 0 0 1 -115 -9 2
 Refer: 92 121 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Gacute
+Encoding: 500 500 701
+GlifName: G_acute
+Width: 1392
+GlyphClass: 2
+Flags: W
+LayerCount: 2
+Fore
+Refer: 141 180 N 1 0 0 1 476 446 2
+Refer: 42 71 N 1 0 0 1 0 0 3
+EndChar
+
+StartChar: gacute
+Encoding: 501 501 702
+GlifName: gacute
+Width: 1087
+GlyphClass: 2
+Flags: W
+LayerCount: 2
+Fore
+Refer: 141 180 N 1 0 0 1 266 -2 2
+Refer: 74 103 N 1 0 0 1 0 0 3
 EndChar
 EndChars
 EndSplineFont
