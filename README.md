@@ -21,7 +21,7 @@ Comic Relief includes every glyph in Comic Sans MS Regular and Bold, as it exist
 
 Similarly, there is a "Pro" version of Comic Sans that includes additional glyphs, swashes, ligatures, etc. Comic Relief is not a metrically equivalent replacement for Comic Sans Pro, but some sort of "Comic Relief Preaux" typeface is on the list of someday-when-I-have-more-time projects.
 
-In order to get Comic Relief to a state suitable for inclusion in Google Fonts a small number of glyphs have been added, technically making the Comic Relief character set a slight superset of the Comic Sans MS character set.
+In order to get Comic Relief to a state suitable for inclusion in Google Fonts and to expand the language coverage, a small number of glyphs have been added, technically making the Comic Relief character set a superset of the Comic Sans MS character set.
 
 Comic Relief is in maintenance mode. Bugfixes to the Regular and Bold weights will be prioritized, but there is no timeline for italic or Preaux variants. Please file a bug if you find an issue or would like to see something tweaked. Contributions are very welcome, especially if you want to tackle italic or Preaux.
 
@@ -48,10 +48,8 @@ The proof files and QA tests are also available automatically via GitHub Actions
 
 ## Most Recent Change
 
-**V1.300 26 Oct 2025**
-- Added glyphs for full Vietnamese language coverage
-- Fixed jagged outlines on regular weight 'þ' and bold '₵'
-- Fixed poor diacritic alignment on combined variants of bold 'E'
+**V1.310 26 DEV 2026**
+- Added 'Ǵ' and 'ǵ' for full Karakalpak language coverage
 
 ## License
 
